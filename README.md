@@ -12,7 +12,7 @@
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Features](#-features)
 - [Project Demo](#-project-demo)
@@ -32,22 +32,22 @@
 ## Features
 
 ### Core Functionality
-- ✅ **Product Catalogue** - Manage products with codes, names, and prices
-- ✅ **Basket Management** - Add products and calculate total with discounts
-- ✅ **Tiered Delivery Pricing** - Automatic delivery fee calculation based on subtotal
-- ✅ **Promotional Offers** - Pluggable offer strategies (e.g., buy 2 get 50% off)
-- ✅ **Precise Currency Handling** - BigDecimal arithmetic to avoid floating-point errors
-- ✅ **Input Validation** - Product code verification with descriptive error messages
+- **Product Catalogue** - Manage products with codes, names, and prices
+- **Basket Management** - Add products and calculate total with discounts
+- **Tiered Delivery Pricing** - Automatic delivery fee calculation based on subtotal
+- **Promotional Offers** - Pluggable offer strategies (e.g., buy 2 get 50% off)
+- **Precise Currency Handling** - BigDecimal arithmetic to avoid floating-point errors
+- **Input Validation** - Product code verification with descriptive error messages
 
 ### Technical Features
-- ✅ **Dependency Injection** - Loosely coupled components for testability
-- ✅ **Strategy Pattern** - Extensible offer system
-- ✅ **Clean Architecture** - Separation of concerns with domain-driven design
-- ✅ **Comprehensive Test Suite** - 60 unit and integration tests with 100% coverage
-- ✅ **CLI Demo Script** - Command-line interface with argument support
-- ✅ **CI/CD Ready** - GitHub Actions workflow for Ruby 3.2 and 3.3
-- ✅ **Linting Enforced** - RuboCop configuration with zero offenses
-- ✅ **Task Automation** - Rakefile for common development tasks
+- **Dependency Injection** - Loosely coupled components for testability
+- **Strategy Pattern** - Extensible offer system
+- **Clean Architecture** - Separation of concerns with domain-driven design
+- **Comprehensive Test Suite** - 60 unit and integration tests with 100% coverage
+- **CLI Demo Script** - Command-line interface with argument support
+- **CI/CD Ready** - GitHub Actions workflow for Ruby 3.2 and 3.3
+- **Linting Enforced** - RuboCop configuration with zero offenses
+- **Task Automation** - Rakefile for common development tasks
 
 ### Pricing Examples (Per Requirements)
 
@@ -60,7 +60,7 @@
 
 ---
 
-## 🎬 Project Demo
+## Project Demo
 
 ### Command Line Usage
 
@@ -158,7 +158,7 @@ Finished in 0.01917 seconds
 
 ---
 
-## 🚀 Local Setup
+## Local Setup
 
 ### Step 1: Clone Repository
 
@@ -538,15 +538,15 @@ end
 
 ### Design Principles Applied
 
-✅ **Single Responsibility** - Each class has one reason to change
-✅ **Open/Closed** - Open for extension (new offers), closed for modification
-✅ **Liskov Substitution** - OfferStrategy implementations are interchangeable
-✅ **Interface Segregation** - Minimal, focused interfaces
-✅ **Dependency Inversion** - Depend on abstractions (OfferStrategy interface)
+- **Single Responsibility** - Each class has one reason to change
+- **Open/Closed** - Open for extension (new offers), closed for modification
+- **Liskov Substitution** - OfferStrategy implementations are interchangeable
+- **Interface Segregation** - Minimal, focused interfaces
+- **Dependency Inversion** - Depend on abstractions (OfferStrategy interface)
 
 ---
 
-## 📊 Performance Characteristics
+## Performance Characteristics
 
 ### Time Complexity
 - `Basket#add`: O(1) - Hash insertion
