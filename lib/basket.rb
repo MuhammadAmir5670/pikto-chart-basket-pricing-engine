@@ -15,7 +15,8 @@ class Basket
     @items[code] += 1
   end
 
-  def total
+  # Calculate total as BigDecimal for further operations
+  def total_decimal
     line_items = build_line_items
     merchandise_subtotal = line_items.sum { |_code, h| h[:unit_price] * h[:qty] }
 
@@ -24,7 +25,12 @@ class Basket
     discounted_subtotal = merchandise_subtotal - total_discount
     delivery_fee = @delivery_rules.fee_for(discounted_subtotal)
 
-    MoneyUtil.format(discounted_subtotal + delivery_fee)
+    MoneyUtil.round(amount: discounted_subtotal + delivery_fee)
+  end
+
+  # Format total as string for display (backwards compatible)
+  def total
+    MoneyUtil.format(total_decimal)
   end
 
   private

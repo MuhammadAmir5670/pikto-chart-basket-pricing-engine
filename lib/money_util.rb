@@ -16,10 +16,15 @@ module MoneyUtil
     end
   end
 
+  # Round amount to 2 decimal places for monetary precision
+  def round(amount:, precision: 2)
+    dec(amount).round(precision, BigDecimal::ROUND_DOWN)
+  end
+
+  # Format a BigDecimal amount as a currency string
   def format(amount)
-    # Round down to 2 decimals and return as string with two digits
-    amount = dec(amount).round(2, BigDecimal::ROUND_DOWN)
-    Kernel.format('%.2f', amount)
+    rounded = round(amount: amount, precision: 2)
+    Kernel.format('%.2f', rounded)
   end
 
   def dec_or_nil(value)
