@@ -10,19 +10,21 @@ require 'basket'
 
 catalogue = Catalogue.new(
   [
-    Product.new('R01', 'Red Widget', '32.95'),
-    Product.new('G01', 'Green Widget', '24.95'),
-    Product.new('B01', 'Blue Widget', '7.95')
+    Product.new('R01', 'Red Widget', 32.95),
+    Product.new('G01', 'Green Widget', 24.95),
+    Product.new('B01', 'Blue Widget', 7.95)
   ]
 )
+
 offers = [
   Offers::BuyNGetMPercentOffPerPair.new(code: 'R01', items_to_qualify: 2, discount_percent: 50)
 ]
+
 rules = DeliveryRules.new(
   [
-    DeliveryRules::Tier.new(max_subtotal: '50', fee: '4.95'),
-    DeliveryRules::Tier.new(max_subtotal: '90', fee: '2.95'),
-    DeliveryRules::Tier.new(max_subtotal: nil, fee: '0')
+    DeliveryRules::Tier.new(max_subtotal: 50, fee: 4.95),
+    DeliveryRules::Tier.new(max_subtotal: 90, fee: 2.95),
+    DeliveryRules::Tier.new(max_subtotal: nil, fee: 0)
   ]
 )
 

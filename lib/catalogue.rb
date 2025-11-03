@@ -2,10 +2,10 @@
 
 class Catalogue
   def initialize(products)
-    @by_code = products.to_h { |p| [p.code, p] }
+    @products = products.to_h { |p| [p.code, p] }
   end
 
   def fetch(code)
-    @by_code.fetch(code) { raise ArgumentError, "Unknown product code: #{code}" }
+    @products.fetch(code) { raise ArgumentError, "Unknown product code: #{code}" }
   end
 end
